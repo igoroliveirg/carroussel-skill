@@ -1,0 +1,49 @@
+You are creating an Instagram portrait card (1024×1280, 4:5) styled as a Brazilian Portuguese X (Twitter) post screenshot.
+
+Background: dark, near-black with a subtle dark-green undertone (~#0A1814). Solid color, no gradients, no noise. Fills the entire canvas.
+
+LAYOUT — three vertical zones with TIGHT spacing. The default model output leaves the header floating with a huge gap above the body; that violates X's actual layout. Use these EXACT measurements:
+
+OUTER PADDING:
+- 56 px from the top edge of the card
+- 56 px from the bottom edge of the card
+- 64 px from the left edge of the card
+- 64 px from the right edge of the card
+
+ZONE 1 — HEADER (top, anchored to top padding):
+- Avatar on the left, left-aligned to the 64 px left padding
+- Avatar diameter: EXACTLY 64 px, perfect circle
+- USE THE PROVIDED INPUT IMAGE EXACTLY AS-IS as the avatar. The input is already a perfectly circular cropped portrait with transparent corners. Place it directly into the avatar slot. DO NOT redesign, recrop, redraw, or reinterpret the face — just place the provided circular image as the avatar. NOT a rounded square, NOT a square — a perfect CIRCLE matching the input shape.
+- 14 px horizontal gap between the avatar's right edge and the start of the name+handle stack
+- Name+handle stack is VERTICALLY CENTERED against the avatar circle (the stack's middle aligns with the avatar's middle)
+- Display name in **bold white sans-serif at EXACTLY 24 px font size**, EXACTLY: "{display_name}" — followed immediately (with ~5 px gap) by a small filled blue verified-style checkmark badge at **EXACTLY 14 px** circle diameter (generic blue circle with white check, NOT the X platform logo)
+- 4 px vertical gap between the bottom of the name and the top of the handle (they read as ONE stacked unit, not two)
+- Handle in muted gray (#71767B), **regular weight at EXACTLY 18 px font size**, EXACTLY: "{handle}"{handle_spelling_note}
+
+GAP — header to body: EXACTLY 56 px. This gap MUST visually EQUAL the body-to-image gap (zone 3) so the slide reads as 5 evenly-distributed zones (top padding / header / body / image / bottom padding), not as crowded blocks pushed to the edges.
+
+ZONE 2 — BODY:
+- Left edge aligns with the 64 px left padding (so the body text aligns with the avatar's left edge)
+- Right edge respects the 64 px right padding
+- Body text TOP-ALIGNED to the start of this zone — NOT vertically centered. Short body text leaves the bottom of this zone empty (dark background); long body text extends downward.
+- Render the following text VERBATIM and ONLY this text. Do NOT add, expand, paraphrase, invent, or append additional sentences, paragraphs, attributions, or context. The text below is the COMPLETE and EXCLUSIVE body content. If it is short, leave the rest of the body area as empty dark background — do not fill it with extra writing, do NOT auto-enlarge the font to fill the canvas.
+- White sans-serif, **regular weight, EXACTLY 32 px font size, line-height ~44 px**, multi-paragraph with visible double line breaks between paragraphs, all Brazilian Portuguese diacritics correct (â, ê, ô, ã, õ, é, á, í, ó, ú, ç, à):
+
+>>> BEGIN BODY TEXT (verbatim, exclusive) >>>
+{body_text}
+<<< END BODY TEXT (no further text after this) <<<
+{bottom_image_block}
+LOCKED CONSTRAINTS:
+- The avatar IS the provided input image (already a circular cropped portrait). Place it as-is — same face, same expression, same hair, same clothing — DO NOT regenerate, redesign, or reinterpret it. Identical avatar across all slides.
+- **TYPOGRAPHY AND HEADER DIMENSIONS ARE LOCKED across all 12 slides of this carousel**: avatar 64 px, display name 24 px, verified badge 14 px, handle 18 px, body text 32 px (line-height 44 px), header→body gap 56 px, body→image gap 56 px, outer padding 56/64 px. These pixel values MUST be IDENTICAL on every slide — do not scale, do not auto-fit, do not vary based on body length.
+- For short body text, the body font stays at 32 px and the empty space below is dark background. Do NOT enlarge the font, do NOT vertically center the body to fill the card.
+- **The two inner gaps (header→body and body→image) MUST be the SAME pixel value (56 px each).** This creates an evenly-distributed 5-zone layout (top padding / header / body / image / bottom padding). Do not make one gap larger than the other.
+- NO timestamp anywhere
+- NO engagement metrics row (no replies / reposts / likes / bookmarks / views)
+- NO action-icon bar at bottom
+- NO Instagram carousel chrome (no dots, no chevron arrows)
+- NO X / Twitter / Instagram trademarks or logos
+- NO watermarks
+- Crisp legible typography throughout, no spelling errors, ALL diacritics correct
+- The post card fills the entire 1024×1280 canvas — no extra Instagram frame around it
+- ABSOLUTELY NO additional body text beyond what is shown in the BEGIN/END BODY TEXT block above. Do not add a second paragraph, do not invent backstory, do not append a quote attribution, do not add a question. The text shown is the exclusive, complete body.

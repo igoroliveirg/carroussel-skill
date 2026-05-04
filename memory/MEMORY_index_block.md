@@ -1,0 +1,16 @@
+- [X-Post Design — Tallis Gomes](feedback_x_post_design_tallis.md) — template default p/ carousel X-style: fundo verde-escuro, avatar **circular** (X.com), pré-processar avatar como PNG fixo p/ consistência entre slides, sem timestamp/métricas, 4:5 portrait
+- [Image Text — Humanize First](feedback_image_text_humanize.md) — sempre rodar `/humanizer` em qualquer texto que vai aparecer dentro de uma imagem gerada antes da chamada de geração
+- [Image Language PT-BR](feedback_image_language_pt.md) — todo texto em imagens geradas (quotes, captions, timestamps) deve ser em português brasileiro por padrão
+- [Carousel Hook = Subject Photo](feedback_carousel_hook_subject_photo.md) — primeiro slide do carrossel sempre mostra o rosto/visual do protagonista
+- [Carousel Typography Lock](feedback_carousel_typography_consistency.md) — typography pixel-identical em todos os slides (valores antigos; ver Even Vertical Rhythm para os atuais)
+- [Carousel Zone Spacing](feedback_carousel_zone_spacing.md) — header→body 40px, body→imagem 48px (valores antigos; ver Even Vertical Rhythm para os atuais)
+- [Carousel Real Photos for Public Figures](feedback_carousel_real_photos_public_figures.md) — Dario, Elon, Steve Jobs etc: foto REAL licenciada, nunca gerar likeness via gpt-image-2
+- [Carousel Subject Photo — Solo Only](feedback_carousel_subject_photo_solo_only.md) — foto SOLO/close-up; rejeitar group shots
+- [Carousel Hook — Segue o Fio](feedback_carousel_hook_segue_o_fio.md) — slide 1 termina com "Segue o fio." em parágrafo separado
+- [Carousel Even Vertical Rhythm](feedback_carousel_even_vertical_rhythm.md) — body 32px / line-height 44, avatar 64, name 24, handle 18, badge 14; gaps 56px IGUAIS
+- [Carousel Voice Register — Empresarial](feedback_carousel_register_empresarial.md) — registro empresarial, NUNCA "cara"
+- [Carousel Text-Only Avatar Leak](feedback_carousel_text_only_avatar_leak.md) — slides text-only PRECISAM de "ZONE 3 INTENTIONALLY EMPTY" no prompt
+- [Carousel Cost — Quality Default](feedback_carousel_cost_quality_default.md) — `quality="medium"` (~$0.07/slide) default
+- [Carousel Slide Endings](feedback_carousel_slide_endings.md) — cliffhanger no fim de cada slide do meio; CTA explícito binário no último
+- [Carousel — No Empty Slides](feedback_carousel_no_empty_slides.md) — slides com ≤3 frases PRECISAM ter bottom image
+- [Carousel — Visual Accuracy Audit](feedback_carousel_visual_accuracy_audit.md) — fetch asset real (logo/produto/rosto) ao invés de descrever no prompt

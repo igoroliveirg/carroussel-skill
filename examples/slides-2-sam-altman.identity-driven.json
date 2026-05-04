@@ -1,0 +1,22 @@
+{
+  "topic": "Sam Altman",
+  "language": "pt-BR",
+  "slides": [
+    {
+      "id": 1,
+      "filename": "01_hook.png",
+      "type": "hook",
+      "layout": "text+image",
+      "text": "Sam Altman não está vendendo IA.\n\nEstá vendendo o sistema operacional da próxima década. Todo mundo olha para o ChatGPT como produto. O jogo real é outro: virar a camada onde empresas, pessoas e agentes trabalham. Segue o fio.",
+      "bottom": "Real photograph of Sam Altman — direct gaze, neutral expression, professional editorial shot. Crop tight on his face and upper shoulders, fitting the wide horizontal slot."
+    },
+    {
+      "id": 2,
+      "filename": "02_cta.png",
+      "type": "cta",
+      "layout": "text+image",
+      "text": "A lição: em mudança de plataforma, não vence quem tem só o melhor modelo.\n\nVence quem controla a distribuição, o hábito e o default.\n\nComenta aqui embaixo: OpenAI ou Anthropic? Quem vira o default da IA?",
+      "bottom": "A clean abstract editorial image showing two minimal AI platform towers facing each other across a dark green digital grid, no logos, no readable text, premium tech magazine style, cinematic lighting."
+    }
+  ]
+}

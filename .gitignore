@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.openai_key
+.carroussel/
+carrosseis/
+output/
+slides/
+*.tar.gz
